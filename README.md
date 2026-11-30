@@ -87,6 +87,31 @@
 <table>
   <tr>
     <td width="46%" align="center">
+      <a href="https://bkzz4444.github.io/sip-theory/">
+        <img src="https://raw.githubusercontent.com/bkzz4444/sip-theory/main/assets/preview-matcha.png" alt="SIP THEORY Preview" width="100%" />
+      </a>
+    </td>
+    <td width="54%" valign="middle">
+      <h4><a href="https://github.com/bkzz4444/sip-theory">sip-theory</a></h4>
+      <p>
+        Editorial <b>Interactive Flavour Swipe Beverage Showcase</b> with full-viewport colour morphing, depth parallax, animated taste profile HUD, and slide-over shopping bag.
+      </p>
+      <p>
+        <code>HTML5</code> · <code>CSS3</code> · <code>Modular JS</code> · <code>UI/UX</code>
+      </p>
+      <p>
+        <a href="https://bkzz4444.github.io/sip-theory/">
+          <img src="./assets/btn-live-demo.svg" alt="Live Demo" />
+        </a>
+        &nbsp;
+        <a href="https://github.com/bkzz4444/sip-theory">
+          <img src="./assets/btn-source-code.svg" alt="Source Code" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="46%" align="center">
       <a href="https://bkzz4444.github.io/3d-keyboard-portfolio/">
         <img src="https://raw.githubusercontent.com/bkzz4444/3d-keyboard-portfolio/main/assets/preview-hero.png" alt="3D Interactive Keyboard Portfolio Preview" width="100%" />
       </a>
@@ -110,37 +135,37 @@
       </p>
     </td>
   </tr>
-  <tr>
-    <td width="46%" align="center">
-      <a href="https://bkzz4444.github.io/gojo-hollow-purple/">
-        <img src="https://raw.githubusercontent.com/bkzz4444/gojo-hollow-purple/main/assets/preview-void.png" alt="Gojo Unlimited Void 3D Preview" width="100%" />
-      </a>
-    </td>
-    <td width="54%" valign="middle">
-      <h4><a href="https://github.com/bkzz4444/gojo-hollow-purple">gojo-hollow-purple</a></h4>
-      <p>
-        Interactive <b>3D WebGL Gojo Satoru</b> experience featuring <b>Unlimited Void</b> (3D Black Hole + Accretion Disk), <b>Lapse: Blue</b>, <b>Reversal: Red</b>, and <b>Hollow Purple</b> with Custom GLSL Shaders &amp; HDR Bloom.
-      </p>
-      <p>
-        <code>Three.js</code> · <code>WebGL</code> · <code>GLSL</code> · <code>SVG</code>
-      </p>
-      <p>
-        <a href="https://bkzz4444.github.io/gojo-hollow-purple/">
-          <img src="./assets/btn-live-demo.svg" alt="Live Demo" />
-        </a>
-        &nbsp;
-        <a href="https://github.com/bkzz4444/gojo-hollow-purple">
-          <img src="./assets/btn-source-code.svg" alt="Source Code" />
-        </a>
-      </p>
-    </td>
-  </tr>
 </table>
 
 <details>
-  <summary><b>More Creations · ดูผลงานเพิ่มเติม (1+)</b></summary>
+  <summary><b>More Creations · ดูผลงานเพิ่มเติม (2)</b></summary>
   <br />
   <table>
+    <tr>
+      <td width="46%" align="center">
+        <a href="https://bkzz4444.github.io/gojo-hollow-purple/">
+          <img src="https://raw.githubusercontent.com/bkzz4444/gojo-hollow-purple/main/assets/preview-void.png" alt="Gojo Unlimited Void 3D Preview" width="100%" />
+        </a>
+      </td>
+      <td width="54%" valign="middle">
+        <h4><a href="https://github.com/bkzz4444/gojo-hollow-purple">gojo-hollow-purple</a></h4>
+        <p>
+          Interactive <b>3D WebGL Gojo Satoru</b> experience featuring <b>Unlimited Void</b> (3D Black Hole + Accretion Disk), <b>Lapse: Blue</b>, <b>Reversal: Red</b>, and <b>Hollow Purple</b> with Custom GLSL Shaders &amp; HDR Bloom.
+        </p>
+        <p>
+          <code>Three.js</code> · <code>WebGL</code> · <code>GLSL</code> · <code>SVG</code>
+        </p>
+        <p>
+          <a href="https://bkzz4444.github.io/gojo-hollow-purple/">
+            <img src="./assets/btn-live-demo.svg" alt="Live Demo" />
+          </a>
+          &nbsp;
+          <a href="https://github.com/bkzz4444/gojo-hollow-purple">
+            <img src="./assets/btn-source-code.svg" alt="Source Code" />
+          </a>
+        </p>
+      </td>
+    </tr>
     <tr>
       <td width="46%" align="center">
         <a href="https://bkzz4444.github.io/sharingan-evolution/">
