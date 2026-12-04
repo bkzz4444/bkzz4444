@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 485 175" width="485" height="175" role="img" aria-label="Top Languages">
+  <defs>
+    <linearGradient id="l-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14080c" />
+      <stop offset="55%" stop-color="#09070c" />
+      <stop offset="100%" stop-color="#050508" />
+    </linearGradient>
+    <clipPath id="l-clip">
+      <rect x="0" y="0" width="485" height="175" rx="12" />
+    </clipPath>
+    <clipPath id="l-bar-clip">
+      <rect x="26" y="58" width="433" height="10" rx="5" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#l-clip)">
+    <rect width="485" height="175" fill="url(#l-bg)" />
+    <rect x="0.75" y="0.75" width="483.5" height="173.5" rx="11.5" fill="none" stroke="#c6933d" stroke-opacity="0.32" stroke-width="1" />
+
+    <!-- Header -->
+    <text x="26" y="34" fill="#f3d285" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" letter-spacing="1.2">Most Used Languages</text>
+    <text x="459" y="34" text-anchor="end" fill="#71717a" font-family="'Consolas', monospace" font-size="10.5">LIVE REPOS</text>
+
+    <!-- Stacked Proportion Bar -->
+    <rect x="26" y="58" width="433" height="10" rx="5" fill="#18181b" />
+    <g clip-path="url(#l-bar-clip)">
+      <rect x="26.00" y="58" width="228.68" height="10" fill="#dc2626" />
+      <rect x="254.68" y="58" width="107.05" height="10" fill="#f3d285" />
+      <rect x="361.73" y="58" width="97.27" height="10" fill="#94a3b8" />
+    </g>
+
+    <!-- Legend Grid -->
+    <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">
+      <circle cx="31" cy="92" r="4.5" fill="#dc2626" />
+      <text x="44" y="96" fill="#e4e4e7">HTML</text>
+      <text x="230" y="96" text-anchor="end" fill="#a1a1aa" font-family="'Consolas', 'Courier New', monospace">52.8%</text>
+      <circle cx="255" cy="92" r="4.5" fill="#f3d285" />
+      <text x="268" y="96" fill="#e4e4e7">JavaScript</text>
+      <text x="454" y="96" text-anchor="end" fill="#a1a1aa" font-family="'Consolas', 'Courier New', monospace">24.7%</text>
+      <circle cx="31" cy="118" r="4.5" fill="#94a3b8" />
+      <text x="44" y="122" fill="#e4e4e7">CSS</text>
+      <text x="230" y="122" text-anchor="end" fill="#a1a1aa" font-family="'Consolas', 'Courier New', monospace">22.5%</text>
+    </g>
+  </g>
+</svg>

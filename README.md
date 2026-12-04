@@ -264,8 +264,9 @@
 <div align="center">
   <h3>錄 · GitHub Records</h3>
   <br />
-  <img height="162" src="https://github-readme-stats.vercel.app/api?username=bkzz4444&show_icons=true&bg_color=07060a&title_color=f3d285&icon_color=dc2626&text_color=e5e5e5&border_color=3b2618" alt="ALEXIOS GitHub Stats" />
-  <img height="162" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bkzz4444&layout=compact&bg_color=07060a&title_color=f3d285&text_color=e5e5e5&border_color=3b2618" alt="Top Languages" />
+  <img width="48%" src="./assets/stats-card.svg" alt="ALEXIOS GitHub Stats" />
+  &nbsp;
+  <img width="48%" src="./assets/langs-card.svg" alt="Top Languages" />
 </div>
 
 <br />
