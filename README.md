@@ -87,6 +87,31 @@
 <table>
   <tr>
     <td width="46%" align="center">
+      <a href="https://bkzz4444.github.io/alexios-sound/">
+        <img src="https://raw.githubusercontent.com/bkzz4444/alexios-sound/main/assets/preview-crimson.png" alt="ALEXIOS SOUND — Tactile Vinyl Turntable Preview" width="100%" />
+      </a>
+    </td>
+    <td width="54%" valign="middle">
+      <h4><a href="https://github.com/bkzz4444/alexios-sound">alexios-sound</a></h4>
+      <p>
+        Tactile <b>Audiophile Vinyl Turntable Player</b> with platter inertia physics, articulated tonearm, <code>33 / 45 RPM</code> pitch shift, real-time Web Audio synth &amp; analog crackle, local MP3/WAV loader, and 28-bar LED spectrum visualizer.
+      </p>
+      <p>
+        <code>HTML5</code> · <code>CSS3</code> · <code>Web Audio API</code> · <code>Canvas 2D</code>
+      </p>
+      <p>
+        <a href="https://bkzz4444.github.io/alexios-sound/">
+          <img src="./assets/btn-live-demo.svg" alt="Live Demo" />
+        </a>
+        &nbsp;
+        <a href="https://github.com/bkzz4444/alexios-sound">
+          <img src="./assets/btn-source-code.svg" alt="Source Code" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="46%" align="center">
       <a href="https://bkzz4444.github.io/alexios-archive/">
         <img src="https://raw.githubusercontent.com/bkzz4444/alexios-archive/main/assets/preview-rack.png" alt="ALEXIOS ARCHIVE — On The Rack Preview" width="100%" />
       </a>
@@ -110,37 +135,37 @@
       </p>
     </td>
   </tr>
-  <tr>
-    <td width="46%" align="center">
-      <a href="https://bkzz4444.github.io/sip-theory/">
-        <img src="https://raw.githubusercontent.com/bkzz4444/sip-theory/main/assets/preview-matcha.png" alt="SIP THEORY Preview" width="100%" />
-      </a>
-    </td>
-    <td width="54%" valign="middle">
-      <h4><a href="https://github.com/bkzz4444/sip-theory">sip-theory</a></h4>
-      <p>
-        Editorial <b>Interactive Flavour Swipe Beverage Showcase</b> with full-viewport colour morphing, depth parallax, animated taste profile HUD, and slide-over shopping bag.
-      </p>
-      <p>
-        <code>HTML5</code> · <code>CSS3</code> · <code>Modular JS</code> · <code>UI/UX</code>
-      </p>
-      <p>
-        <a href="https://bkzz4444.github.io/sip-theory/">
-          <img src="./assets/btn-live-demo.svg" alt="Live Demo" />
-        </a>
-        &nbsp;
-        <a href="https://github.com/bkzz4444/sip-theory">
-          <img src="./assets/btn-source-code.svg" alt="Source Code" />
-        </a>
-      </p>
-    </td>
-  </tr>
 </table>
 
 <details>
-  <summary><b>More Creations · ดูผลงานเพิ่มเติม (3)</b></summary>
+  <summary><b>More Creations · ดูผลงานเพิ่มเติม (4)</b></summary>
   <br />
   <table>
+    <tr>
+      <td width="46%" align="center">
+        <a href="https://bkzz4444.github.io/sip-theory/">
+          <img src="https://raw.githubusercontent.com/bkzz4444/sip-theory/main/assets/preview-matcha.png" alt="SIP THEORY Preview" width="100%" />
+        </a>
+      </td>
+      <td width="54%" valign="middle">
+        <h4><a href="https://github.com/bkzz4444/sip-theory">sip-theory</a></h4>
+        <p>
+          Editorial <b>Interactive Flavour Swipe Beverage Showcase</b> with full-viewport colour morphing, depth parallax, animated taste profile HUD, and slide-over shopping bag.
+        </p>
+        <p>
+          <code>HTML5</code> · <code>CSS3</code> · <code>Modular JS</code> · <code>UI/UX</code>
+        </p>
+        <p>
+          <a href="https://bkzz4444.github.io/sip-theory/">
+            <img src="./assets/btn-live-demo.svg" alt="Live Demo" />
+          </a>
+          &nbsp;
+          <a href="https://github.com/bkzz4444/sip-theory">
+            <img src="./assets/btn-source-code.svg" alt="Source Code" />
+          </a>
+        </p>
+      </td>
+    </tr>
     <tr>
       <td width="46%" align="center">
         <a href="https://bkzz4444.github.io/3d-keyboard-portfolio/">
