@@ -87,6 +87,31 @@
 <table>
   <tr>
     <td width="46%" align="center">
+      <a href="https://bkzz4444.github.io/alexios-horology/">
+        <img src="https://raw.githubusercontent.com/bkzz4444/alexios-horology/main/assets/preview-rosegold.png" alt="ALEXIOS HOROLOGY — Mechanical Tourbillon Preview" width="100%" />
+      </a>
+    </td>
+    <td width="54%" valign="middle">
+      <h4><a href="https://github.com/bkzz4444/alexios-horology">alexios-horology</a></h4>
+      <p>
+        Swiss <b>Mechanical Flying Tourbillon Atelier</b> with interlocking involute gear train, live <code>4 Hz / 3 Hz</code> oscillating balance wheel &amp; pulsing hairspring, physical flyback chronograph pushers, crown winding, and <b>Super-LumiNova Night Mode</b>.
+      </p>
+      <p>
+        <code>HTML5</code> · <code>CSS3</code> · <code>Canvas 2D</code> · <code>Web Audio API</code>
+      </p>
+      <p>
+        <a href="https://bkzz4444.github.io/alexios-horology/">
+          <img src="./assets/btn-live-demo.svg" alt="Live Demo" />
+        </a>
+        &nbsp;
+        <a href="https://github.com/bkzz4444/alexios-horology">
+          <img src="./assets/btn-source-code.svg" alt="Source Code" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="46%" align="center">
       <a href="https://bkzz4444.github.io/alexios-sound/">
         <img src="https://raw.githubusercontent.com/bkzz4444/alexios-sound/main/assets/preview-crimson.png" alt="ALEXIOS SOUND — Tactile Vinyl Turntable Preview" width="100%" />
       </a>
@@ -110,37 +135,37 @@
       </p>
     </td>
   </tr>
-  <tr>
-    <td width="46%" align="center">
-      <a href="https://bkzz4444.github.io/alexios-archive/">
-        <img src="https://raw.githubusercontent.com/bkzz4444/alexios-archive/main/assets/preview-rack.png" alt="ALEXIOS ARCHIVE — On The Rack Preview" width="100%" />
-      </a>
-    </td>
-    <td width="54%" valign="middle">
-      <h4><a href="https://github.com/bkzz4444/alexios-archive">alexios-archive</a></h4>
-      <p>
-        Interactive <b>Boutique Streetwear Clothing Rack</b> with 3D hanger parting physics, live colourway switcher, dark editorial fabric inspection modal, and slide-over bag.
-      </p>
-      <p>
-        <code>HTML5</code> · <code>CSS 3D</code> · <code>Modular JS</code> · <code>UI/UX</code>
-      </p>
-      <p>
-        <a href="https://bkzz4444.github.io/alexios-archive/">
-          <img src="./assets/btn-live-demo.svg" alt="Live Demo" />
-        </a>
-        &nbsp;
-        <a href="https://github.com/bkzz4444/alexios-archive">
-          <img src="./assets/btn-source-code.svg" alt="Source Code" />
-        </a>
-      </p>
-    </td>
-  </tr>
 </table>
 
 <details>
-  <summary><b>More Creations · ดูผลงานเพิ่มเติม (4)</b></summary>
+  <summary><b>More Creations · ดูผลงานเพิ่มเติม (5)</b></summary>
   <br />
   <table>
+    <tr>
+      <td width="46%" align="center">
+        <a href="https://bkzz4444.github.io/alexios-archive/">
+          <img src="https://raw.githubusercontent.com/bkzz4444/alexios-archive/main/assets/preview-rack.png" alt="ALEXIOS ARCHIVE — On The Rack Preview" width="100%" />
+        </a>
+      </td>
+      <td width="54%" valign="middle">
+        <h4><a href="https://github.com/bkzz4444/alexios-archive">alexios-archive</a></h4>
+        <p>
+          Interactive <b>Boutique Streetwear Clothing Rack</b> with 3D hanger parting physics, live colourway switcher, dark editorial fabric inspection modal, and slide-over bag.
+        </p>
+        <p>
+          <code>HTML5</code> · <code>CSS 3D</code> · <code>Modular JS</code> · <code>UI/UX</code>
+        </p>
+        <p>
+          <a href="https://bkzz4444.github.io/alexios-archive/">
+            <img src="./assets/btn-live-demo.svg" alt="Live Demo" />
+          </a>
+          &nbsp;
+          <a href="https://github.com/bkzz4444/alexios-archive">
+            <img src="./assets/btn-source-code.svg" alt="Source Code" />
+          </a>
+        </p>
+      </td>
+    </tr>
     <tr>
       <td width="46%" align="center">
         <a href="https://bkzz4444.github.io/sip-theory/">

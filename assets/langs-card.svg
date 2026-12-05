@@ -23,22 +23,26 @@
     <!-- Stacked Proportion Bar -->
     <rect x="26" y="58" width="433" height="10" rx="5" fill="#18181b" />
     <g clip-path="url(#l-bar-clip)">
-      <rect x="26.00" y="58" width="228.68" height="10" fill="#dc2626" />
-      <rect x="254.68" y="58" width="107.05" height="10" fill="#f3d285" />
-      <rect x="361.73" y="58" width="97.27" height="10" fill="#94a3b8" />
+      <rect x="26.00" y="58" width="179.92" height="10" fill="#dc2626" />
+      <rect x="205.92" y="58" width="142.52" height="10" fill="#f3d285" />
+      <rect x="348.45" y="58" width="96.98" height="10" fill="#94a3b8" />
+      <rect x="445.43" y="58" width="13.57" height="10" fill="#3b82f6" />
     </g>
 
     <!-- Legend Grid -->
     <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">
       <circle cx="31" cy="92" r="4.5" fill="#dc2626" />
       <text x="44" y="96" fill="#e4e4e7">HTML</text>
-      <text x="230" y="96" text-anchor="end" fill="#a1a1aa" font-family="'Consolas', 'Courier New', monospace">52.8%</text>
+      <text x="230" y="96" text-anchor="end" fill="#a1a1aa" font-family="'Consolas', 'Courier New', monospace">41.6%</text>
       <circle cx="255" cy="92" r="4.5" fill="#f3d285" />
       <text x="268" y="96" fill="#e4e4e7">JavaScript</text>
-      <text x="454" y="96" text-anchor="end" fill="#a1a1aa" font-family="'Consolas', 'Courier New', monospace">24.7%</text>
+      <text x="454" y="96" text-anchor="end" fill="#a1a1aa" font-family="'Consolas', 'Courier New', monospace">32.9%</text>
       <circle cx="31" cy="118" r="4.5" fill="#94a3b8" />
       <text x="44" y="122" fill="#e4e4e7">CSS</text>
-      <text x="230" y="122" text-anchor="end" fill="#a1a1aa" font-family="'Consolas', 'Courier New', monospace">22.5%</text>
+      <text x="230" y="122" text-anchor="end" fill="#a1a1aa" font-family="'Consolas', 'Courier New', monospace">22.4%</text>
+      <circle cx="255" cy="118" r="4.5" fill="#3b82f6" />
+      <text x="268" y="122" fill="#e4e4e7">Python</text>
+      <text x="454" y="122" text-anchor="end" fill="#a1a1aa" font-family="'Consolas', 'Courier New', monospace">3.1%</text>
     </g>
   </g>
 </svg>
